@@ -111,9 +111,9 @@ def _check_iluvatar_available() -> bool:
 
 
 def _get_tex():
-    import transformer_engine_iluvatar.pytorch.ixte_torch
+    from .ixte_compat import get_ixte_api
 
-    return transformer_engine_iluvatar.pytorch.ixte_torch
+    return get_ixte_api()
 
 
 class IluvatarBackend(TEFLBackendBase):
